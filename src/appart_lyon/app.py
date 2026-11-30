@@ -51,15 +51,24 @@ USER_AGENT = f"appart-lyon/{version('appart-lyon')} (+{PROJECT_URL})"
 logger = logging.getLogger("appart_lyon")
 
 
+def _log_handlers(log_path: Path) -> list[logging.Handler]:
+    """Rotating file, plus the console when there is one (not under pythonw)."""
+    log_path.parent.mkdir(exist_ok=True)
+    handlers: list[logging.Handler] = [
+        RotatingFileHandler(
+            log_path, maxBytes=2_000_000, backupCount=5, encoding="utf-8"
+        )
+    ]
+    if sys.stdout is not None:
+        handlers.append(logging.StreamHandler(sys.stdout))
+    return handlers
+
+
 def _setup_logging() -> None:
-    LOG_PATH.parent.mkdir(exist_ok=True)
-    handler = RotatingFileHandler(
-        LOG_PATH, maxBytes=2_000_000, backupCount=5, encoding="utf-8"
-    )
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
-        handlers=[handler, logging.StreamHandler(sys.stdout)],
+        handlers=_log_handlers(LOG_PATH),
     )
     # httpx logs every request URL at INFO, tracking tokens included.
     logging.getLogger("httpx").setLevel(logging.WARNING)
