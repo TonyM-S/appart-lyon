@@ -1,0 +1,769 @@
+From: "SeLoger" <annonces@alertes.seloger.com>
+To: owner@example.com
+Subject: 1 nouvelle annonce : Villeurbanne
+Date: Mon, 30 Nov 2026 14:04:27 -0600
+Message-ID: <fixture-seloger-1@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7535742580681904778=="
+
+--===============7535742580681904778==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Version texte non utilisée par le parseur.
+
+--===============7535742580681904778==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir=3D"ltr" xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:o=3D"urn:schem=
+as-microsoft-com:office:office" lang=3D"fr">
+<head>
+    <meta name=3D"HandheldFriendly" content=3D"True">
+    <meta name=3D"format-detection" content=3D"telephone=3Dno date=3Dno, addr=
+ess=3Dno, email=3Dno">
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <title>1 nouvelle annonce : Villeurbanne</title>
+    <link rel=3D"preconnect" href=3D"https://fonts.googleapis.com">
+    <link rel=3D"preconnect" href=3D"https://fonts.gstatic.com" crossorigin=
+=3D"">
+    <link href=3D"https://assets.meilleursagents.com/web/gemini/fonts/2023120=
+1/cera-sl-sys/font-face.css" rel=3D"stylesheet" type=3D"text/css">
+    <!--[if (mso 16)]>     <style type=3D"text/css">     a {text-decoration: =
+none;}     </style>     <![endif]--><!--[if gte mso 9]><style>sup { font-size=
+: 100% !important; }</style><![endif]--><!--[if gte mso 9]>     <xml>     <o:=
+OfficeDocumentSettings>     <o:AllowPNG></o:AllowPNG>     <o:PixelsPerInch>96=
+</o:PixelsPerInch>     </o:OfficeDocumentSettings>     </xml>     <![endif]-->
+ <style type=3D"text/css">
+    html{
+        margin: 0;
+    }
+    body{
+        margin: 0;
+        background-color: #F9F9F9;
+        font-family: 'CeraSL', Helvetica, Arial, sans-serif !important;
+    }
+    #outlook a {
+        padding:0;
+    }
+    span.MsoHyperlink,
+    span.MsoHyperlinkFollowed {
+        color:inherit;
+        mso-style-priority:99;
+    }
+    a.es-button {
+        mso-style-priority:100!important;
+        text-decoration:none!important;
+    }
+    a[x-apple-data-detectors] {
+        color:inherit!important;
+        text-decoration:none!important;
+        font-size:inherit!important;
+        font-family:inherit!important;
+        font-weight:inherit!important;
+        line-height:inherit!important;
+    }
+
+    /* Re-style iPhone automatic links (eg. phone numbers) */
+    .appleLinks a {
+        color: #1C3452;
+        text-decoration: none;
+    }
+    .appleLinksGrey a {
+        color: #323232;
+        text-decoration: none;
+    }
+    .appleLinksWhite a {
+        color: #ffffff !important;
+        text-decoration: none !important;
+    }
+
+/*FONTS*/
+@media screen
+ {
+ .foo
+  {
+   /*ORANGE MAIL*/
+  }
+ @font-face {
+ font-family: 'CeraSL';
+ font-style: normal;
+ font-weight: 400;
+ src: url(https://website-assets.seloger.com/commons/fonts/cera-sl/CeraSLsys-=
+Regular.woff2) format('woff2');
+    font-display:swap;
+  }
+ @font-face {
+    font-family: 'CeraSL';
+ font-style: bold;
+ font-weight: 700;
+ src: url(https://website-assets.seloger.com/commons/fonts/cera-sl/CeraSLsys-=
+Bold.woff2) format('woff2');
+    font-display:swap;
+  }
+ }
+   =20
+    /*RESPONSIVE*/
+ @media only screen and (max-width:320px)
+  {
+   .foo {
+      /*ORANGE MAIL*/
+    }
+    .fixiOS {
+     width: 320px !important;
+    }
+    .mobile-button {
+        align: center !important;
+        text-align: center !important;
+    }
+    .mobile-button span {
+        align: center !important;
+        text-align: center !important;
+        max-width:600px !important;
+        width: 100% !important;
+    }
+    .mobile-button a {
+        align: center !important;
+        text-align: center !important;
+        display:block !important;
+        padding:8px 16px 8px 16px !important;
+    }
+    .col-auto {
+        width: 100% !important;
+        display: block;
+    }
+    .pt-16 {
+        padding-top: 16px!important;
+    }
+    .pb-8 {
+        padding-bottom: 8px!important;
+    }
+    .pt-24 {
+        padding-top: 16px!important;
+    }
+    .pl-24 {
+        padding-left: 24px!important;
+        padding-right: 24px!important
+    }
+    .mobile-teaser {
+        align: center !important;
+        text-align: center !important;
+    }
+  }
+ @media only screen and (min-width:321px) and (max-width:420px)
+  {
+   .foo {
+        /*ORANGE MAIL*/
+    }
+    .fixiOS {
+        width: 419px !important;
+    }
+    .mobile-button {
+        align: center!important;
+        text-align: center !important;
+    }
+    .mobile-button span {
+        max-width:600px !important;
+        width: 100% !important;
+    }
+    .mobile-button a {
+        align: center !important;
+        text-align: center !important;
+        display:block !important;
+        padding:8px 16px 8px 16px !important;
+    }
+    .col-auto {
+        width: 100% !important;
+        display: block;
+    }
+    .pt-16 {
+        padding-top: 16px!important;
+    }
+    .pb-8 {
+        padding-bottom: 8px!important;
+    }
+    .pt-24 {
+        padding-top: 24px!important;
+    }
+    .pl-24 {
+        padding-left: 24px!important;
+        padding-right: 24px!important
+    }
+    .mobile-teaser {
+        align: center !important;
+        text-align: center !important;
+    }
+   }
+  @media screen and (max-width:640px)
+  {
+   .foo {
+        /*ORANGE MAIL*/
+    }
+    .container-fluid {
+        width: 100% !important
+    }
+    .container-90 {
+        width: 91.25% !important;
+        min-width: 310px;
+    }
+    .container-75 {
+        width: 75% !important
+    }
+    .d-none {
+        display: none!important;
+    }
+    .img-fluid {
+        width: 100% !important;
+        height: auto !important;
+    }
+    .col-auto {
+        width: 270px;
+        display: block;
+    }
+    .mobile-button {
+        align: left!important ;
+        text-align: left;
+        width:auto
+    }
+    .mobile-teaser {
+        align: left;
+        text-align: left=20
+    }
+    .h-200 {
+        height: 200px!important;
+    }
+    .es-mobile-hidden, .es-hidden  {
+        display:none!important=20
+    }
+    .es-desk-hidden  {=20
+        width:auto!important; overflow:visible!important; float:none!importan=
+t; max-height:inherit!important; line-height:inherit!important
+    }
+   }   =20
+
+ </style>
+</head>
+<body class=3D"body" style=3D"width:100%;height:100%;padding:0;Margin:0"><sty=
+le type=3D"text/css">
+div.preheader=20
+{ display: none !important; }=20
+</style>
+<div class=3D"preheader" style=3D"font-size: 1px; display: none !important;">=
+1 nouvelle annonce correspondant =C3=A0 certains de vos crit=C3=A8res pourrai=
+t vous int=C3=A9resser. Nous avons =C3=A9largi vos crit=C3=A8res de recherche=
+s pour vous aider =C3=A0 trouver le bien id=C3=A9al.</div> =20
+ <div style=3D"background-color:#F9F9F9" lang=3D"fr">
+ <!--[if gte mso 9]>   <v:background xmlns:v=3D"urn:schemas-microsoft-com:vml=
+" fill=3D"t">    <v:fill type=3D"tile" color=3D"#F9F9F9"></v:fill>   </v:back=
+ground>  <![endif]-->
+
+<!--MAIN CONTAINER-->
+  <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-table-l=
+space:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;pa=
+dding:0;Margin:0;width:100%;height:100%;background-repeat:repeat;background-p=
+osition:center top;background-color:#F9F9F9"  cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%">
+   <tr>
+    <td style=3D"padding:0;Margin:0" valign=3D"center"> =20
+     <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;background-color:#FFFFFF;width:640px" bgcolor=3D"#FFFFFF" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"640" align=3D"center">
+      <tr>
+       <td>
+   <!--LOGO--> =20
+        <table class=3D"container-90" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:560px" width=3D"560" bgcolor=3D"#FFFFFF" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+         <tr>
+          <td align=3D"center" style=3D"Margin:0px;padding:40px 0px 40px 0px;=
+width:100%;">
+           <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN001" target=3D"=
+_blank" style=3D"text-decoration:none;" name=3D"logo" ><img src=3D"https://im=
+age.by.seloger.com/lib/fe2311737364047b731d79/m/1/eadcb611-0848-4dad-a9aa-3e8=
+a3513263c.png" alias=3D"logo" name=3D"logo" alt=3D"seloger_logo" width=3D"149=
+" border=3D"0" style=3D"display: block;"></a>
+          </td>
+         </tr>
+        </table>
+   <!--END LOGO-->
+       =20
+    <!--HERO TITLE-->
+        <table class=3D"container-90" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:560px" width=3D"560" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" =
+align=3D"center">
+         <tbody>
+          <tr>
+           <td style=3D"Margin:0;padding:0px 0px 16px 0px; background-color:#=
+FFFFFF;" bgcolor=3D"#FFFFFF" align=3D"center">
+            <h1 style=3D"Margin:0;font-family:'CeraSL', Helvetica, Arial, san=
+s-serif; mso-line-height-rule:exactly; letter-spacing:0; font-size:24px;font-=
+style:normal;font-weight:bold;line-height:32px;color:#000000;">
+             =20
+               1 nouvelle annonce <br class=3D"d-none">pourrait vous int=C3=
+=A9resser
+             =20
+            </h1>
+           </td>
+          </tr>
+         </tbody>
+        </table>
+   <!--END HERO TITLE-->
+        =20
+   =20
+
+
+=20
+
+        =20
+
+
+        =20
+   <!--LISTING-->
+
+    <table class=3D"container-90" role=3D"presentation" style=3D"mso-table-ls=
+pace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;wid=
+th:560px" width=3D"560" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" alig=
+n=3D"center">
+     <tr>
+      <td style=3D"Margin:0;padding:24px 0px 24px 0px; background-color:#FFFF=
+FF;" bgcolor=3D"#FFFFFF" align=3D"center">
+       <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-ta=
+ble-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0=
+px;width:560px" width=3D"560" cellspacing=3D"0" cellpadding=3D"0" border=3D"0=
+" align=3D"center">
+        <tr>=20
+
+<!-- Start Object Picture-->=20
+
+          <th align=3D"left" class=3D"col-auto" valign=3D"top">
+          <table class=3D"container-fluid" role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" align=3D"center" wid=
+th=3D"270">
+           <tr>
+            <td Background=3D"https://cdnihddipa.cloudimg.io/0/2/f/6/02f62f88=
+-c413-4a6d-8528-2dea655eabdd.jpg?ci_seal=3D44efb04e5ebf788ac4a87a972999722e8c=
+93f1ec&h=3D400&w=3D540" style=3D"background-image: url('https://cdnihddipa.cl=
+oudimg.io/0/2/f/6/02f62f88-c413-4a6d-8528-2dea655eabdd.jpg?ci_seal=3D44efb04e=
+5ebf788ac4a87a972999722e8c93f1ec&h=3D400&w=3D540'); background-repeat: no-rep=
+eat; background-size: cover; background-position:center; height: 200px; -webk=
+it-border-radius: 16px; -moz-border-radius: 16px; border-radius:16px;" class=
+=3D"h-200" valign=3D"top">
+                <!--[if gte mso 12]>                 <v:image xmlns:v=3D"urn:=
+schemas-microsoft-com:vml" style=3D"width:270px;height:200px;" color=3D"#ffff=
+ff" src=3D"https://cdnihddipa.cloudimg.io/0/2/f/6/02f62f88-c413-4a6d-8528-2de=
+a655eabdd.jpg?ci_seal=3D44efb04e5ebf788ac4a87a972999722e8c93f1ec&h=3D200&w=3D=
+270" />                 <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml" fil=
+l=3D"false" stroke=3D"false" style=3D"position:relative;width:270px;height:20=
+0px;">                 <v:textbox inset=3D"0,0,0,0">                 <![endif=
+]-->
+              <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN002" name=3D=
+"adimage1_1"  style=3D"border: none; text-decoration: none;" target=3D"_blank=
+">
+               <table  role=3D"presentation" align=3D"center" border=3D"0" ce=
+llspacing=3D"0" cellpadding=3D"0"class=3D"container-fluid" >
+                <tr>
+                 <td width=3D"270" height=3D"200" class=3D"h-200" align=3D"le=
+ft">
+                  <img src=3D"https://image.by.seloger.com/lib/fe231173736404=
+7b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png" alt=3D"" width=3D"270"=
+ height=3D"200" style=3D"display: block;" class=3D"img-fluid">
+                 </td>
+                </tr>
+               </table>
+              </a>
+             <!--[if gte mso 12]>     </v:textbox>     </v:rect>     <![endif=
+]-->
+            </td>
+           </tr>
+          </table>
+         </th>
+                     =20
+         =20
+        <!-- End Object Picture-->
+
+         <th width=3D"20" class=3D"d-none">
+         </th>
+         <th align=3D"right" class=3D"col-auto pt-16" width=3D"270">
+          <table class=3D"container-fluid" role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" align=3D"left">
+           <tr>
+            <td style=3D"Margin:0;padding:0px 0px 0px 0px;" ><span style=3D"m=
+so-style-priority:100 !important;text-decoration:none !important;mso-line-hei=
+ght-rule:exactly;color:#2B2B2B;font-size:14px;padding:2px 8px 2px 8px;display=
+:inline-block;border-style:solid;border-color:#eeeeee;background:#eeeeee;bord=
+er-width:2px;display:inline-block;border-radius:25px;width:auto;font-family:i=
+mmo Sans, regular, arial, sans-serif;font-weight:normal;font-style:normal;lin=
+e-height:20px;text-align:left;letter-spacing:0;mso-padding-alt:4px;mso-border=
+-alt:2px solid">
+            =20
+              Recherche =C3=A9largie
+            =20
+            </span>
+            </td>
+           </tr>
+           <tr>
+            <td align=3D"left" style=3D"font-weight: normal; Padding:4px 0px =
+0px 0px; color: #2B2B2B; line-height:32px; font-family:'CeraSL', Helvetica, A=
+rial, sans-serif;">
+             <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN003" name=3D"=
+adprice1_1"  style=3D"color: #2B2B2B; font-size:24px; font-style:normal;line-=
+height:32px; font-family:'CeraSL',  Helvetica, Arial, sans-serif; text-decora=
+tion: none;" target=3D"_blank"><span style=3D"color: #2B2B2B; font-size:24px;=
+ font-style:normal;line-height:32px; font-family:'CeraSL', Helvetica, Arial, =
+sans-serif; text-decoration: none;" ><strong>507=C2=A0=E2=82=AC/mois </strong=
+></span><span style=3D"color: #262626; font-size:14px; font-style:normal;line=
+-height:20px; font-family:'CeraSL', Helvetica, Arial, sans-serif; text-decora=
+tion: none;" >charges comprises</span></a>
+            </td>
+           </tr>
+           <tr>
+            <td align=3D"left" style=3D"font-weight: normal; Padding:4px 0px =
+0px 0px; color: #262626; font-size:16px; font-family:'CeraSL', Helvetica, Ari=
+al, sans-serif; font-style:normal;line-height:24px;">
+             <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN004" name=3D"=
+adtype1_1"  target=3D"_blank" style=3D"color: #262626; text-decoration: none;=
+"><strong>Chambre en colocation appartement meubl=C3=A9</strong></a>
+            </td>
+           </tr>
+           <tr>
+            <td align=3D"left" style=3D"font-weight: normal; Padding:4px 0px =
+0px 0px; color: #262626; font-size:14px; font-family:'CeraSL', Helvetica, Ari=
+al, sans-serif; font-style:normal;line-height:20px;">
+             <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN005" name=3D"=
+adcriteria1_1"  target=3D"_blank" style=3D"color: #262626; text-decoration: n=
+one;">6 pi=C3=A8ces &middot; 70 m=C2=B2</a>
+            </td>
+           </tr>
+           <tr>
+            <td align=3D"left" style=3D"font-weight: normal; Padding:4px 0px =
+0px 0px; color: #262626; font-size:14px; font-family:'CeraSL', Helvetica, Ari=
+al, sans-serif; font-style:normal;line-height:20px;">
+             <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN006" name=3D"=
+adlocation1_1"  target=3D"_blank" style=3D"color: #646464; text-decoration: n=
+one;">
+             La Perrali=C3=A8re,=20
+            =20
+             Villeurbanne
+             (69100)
+             </a>
+            </td>
+           </tr>
+           <tr>
+            <td class=3D"mobile-button" style=3D"Margin:0;padding:12px 0px 0p=
+x 0px;" ><span style=3D"border-style:solid;border-color:#2B2B2B;background:#2=
+B2B2B;border-width:2px;display:inline-block;border-radius:25px;width:auto"><a=
+ href=3D"https://click.by.seloger.com/?qs=3DTOKEN007" name=3D"adbutton1_1"  s=
+tyle=3D"mso-style-priority:100 !important;text-decoration:none !important;mso=
+-line-height-rule:exactly;color:#2B2B2B;font-size:16px;padding:4px 16px 4px 1=
+6px;display:inline-block;background:#FFFFFF;border-radius:25px;font-family:'C=
+eraSL', Helvetica, Arial, sans-serif;font-weight:bold;font-style:normal;line-=
+height:24px;width:auto;text-align:left;letter-spacing:0;mso-padding-alt:4px;m=
+so-border-alt:2px solid #2B2B2B" target=3D"_blank">Voir l'annonce</a></span>
+            </td>
+           </tr>
+          </table>
+         </th>
+        </tr>
+       </table>
+      </td>
+     </tr>
+    </table>
+<!--END LISTING-->
+
+<!--LISTING SPACER-->
+<table class=3D"container-90" role=3D"presentation" style=3D"mso-table-lspace=
+:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:5=
+60px; background-color:#FFFFFF;" width=3D"560" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+  <tr>
+   <td height=3D"1" bgcolor=3D"#E0E0E0" style=3D"height:1px; line-height:1px;=
+ mso-line-height-alt:1px; mso-line-height:1px; mso-line-height-rule: exactly;=
+ mso-height-alt:1px; mso-height:1px; mso-height-rule: exactly; font-size:1px;=
+">&nbsp;</td>
+  </tr>
+ </table>
+<!--END LISTING SPACER-->
+        =20
+           =20
+
+ <!--UNSUB BLOCK-->     =20
+ <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-table-ls=
+pace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;bac=
+kground-color:#FFFFFF;width:640px" bgcolor=3D"#FFFFFF" border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0" width=3D"640" align=3D"center">
+  <tr>
+   <td style=3D"Margin:0;padding:24px 0px 24px 0px">
+    <table class=3D"container-90"  role=3D"presentation" style=3D"mso-table-l=
+space:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px; b=
+order-radius:16px;background-color:#F9F9F9; width:560px" width=3D"560" bgcolo=
+r=3D"#F9F9F9" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"cente=
+r">
+     <tr>
+      <td style=3D"Margin:0;padding:24px 0 24px 0; border-radius:16px;" align=
+=3D"center">
+       <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-ta=
+ble-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0=
+px; border-radius:16px;background-color:#F9F9F9;width:560px" width=3D"560" ce=
+llspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"center" bgcolor=3D"#F=
+9F9F9">
+        <tr> =20
+          <th align=3D"left" class=3D"col-auto pb-8 mobile-teaser" valign=3D"=
+middle" >
+            <table class=3D"container-fluid pl-24 mobile-teaser" role=3D"pres=
+entation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#F9F9F9=
+" align=3D"center">
+             <tr>=20
+              <td style=3D"Margin:0; padding:0 24px 0 24px;" align=3D"center"=
+ valign=3D"middle">
+                <img src=3D"https://image.by.seloger.com/lib/fe2311737364047b=
+731d79/m/1/a385eb83-989c-4c47-bdd7-1df107a892e0.png" height=3D"62" style=3D"d=
+isplay: block;" >
+              </td>
+             </tr>
+            </table>
+           </th>=20
+         <th align=3D"right" class=3D"col-auto mobile-teaser" valign=3D"middl=
+e" >
+          <table class=3D"container-fluid pl-24 mobile-teaser" style=3D"Paddi=
+ng:0px 24px 0px 0px;" role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" bgcolor=3D"#F9F9F9"  width=3D"100%">
+           <tr>
+            <td class=3D"mobile-teaser" style=3D"font-weight: normal; color: =
+#000000; font-size:16px; line-height:24px; font-family:'CeraSL', Helvetica, A=
+rial, sans-serif;">
+              <b>Vous souhaitez recevoir uniquement les biens qui corresponde=
+nt exactement =C3=A0 votre recherche ?</b><br>
+            </td>
+           </tr>
+           <tr>
+            <td  class=3D"mobile-teaser" style=3D"font-weight: normal; color:=
+ #E30613; font-size:14px; line-height:24px; font-family:'CeraSL', Helvetica, =
+Arial, sans-serif; font-style:normal;">
+             <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN008"  name=3D=
+"box_sachange"  target=3D"_blank" style=3D"color: #E30613; text-decoration: n=
+one;">Se d=C3=A9sabonner des offres alternatives&nbsp;&rarr;</a>
+            </td>
+           </tr>
+          </table>
+         </th>
+        </tr>
+       </table> =20
+      </td>
+     </tr>
+    </table>
+    <table class=3D"container-90"  role=3D"presentation" style=3D"mso-table-l=
+space:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px; b=
+order-radius:16px;background-color:#F9F9F9; width:560px" width=3D"560" bgcolo=
+r=3D"#F9F9F9" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"cente=
+r">
+     <tr>
+      <td style=3D"Margin:0;padding:24px 0px 0px 0px; background-color:#FFFFF=
+F; font-family:'CeraSL', Helvetica, Arial, sans-serif; mso-line-height-rule:e=
+xactly; letter-spacing:0; font-size:16px;font-style:normal;font-weight:normal=
+;line-height:24px;color:#323232;text-decoration:none;" bgcolor=3D"#FFFFFF" al=
+ign=3D"center">
+          <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN009" target=3D"_=
+blank" style=3D"color: #323232; text-decoration:underline;"  name=3D"footer_s=
+achange">G=C3=A9rer mes alertes et abonnements</a> |
+          <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN010" target=3D"_=
+blank" style=3D"color: #323232; text-decoration:underline;" name=3D"footer_sa=
+unsubscribe" >Arr=C3=AAter cette alerte</a>
+      </td>
+     </tr>
+    </table>
+   </td>
+  </tr>
+ </table>
+<!--END UNSUB BLOCK-->=20
+<!--SPACER-->
+<table class=3D"container-90" role=3D"presentation" style=3D"mso-table-lspace=
+:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:5=
+60px; background-color:#FFFFFF;" width=3D"560" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+  <tr>
+   <td height=3D"1" bgcolor=3D"#E0E0E0" style=3D"height:1px; line-height:1px;=
+ mso-line-height-alt:1px; mso-line-height:1px; mso-line-height-rule: exactly;=
+ mso-height-alt:1px; mso-height:1px; mso-height-rule: exactly; font-size:1px;=
+">&nbsp;</td>
+  </tr>
+ </table>
+<!--END SPACER-->
+
+       </td>
+      </tr>
+     </table>
+                =20
+  <!--FOOTER--> =20
+     <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;background-color:#FFFFFF;width:640px" bgcolor=3D"#FFFFFF" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"640" align=3D"center">
+      <tr>
+       <td>
+        <table class=3D"container-90" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:560px" width=3D"560" bgcolor=3D"#FFFFFF" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+           <tr>
+            <td style=3D"Margin:0;padding:24px 0px 12px 0px; background-color=
+:#FFFFFF; font-family:'CeraSL', Helvetica, Arial, sans-serif; mso-line-height=
+-rule:exactly; letter-spacing:0; font-size:16px;font-style:normal;font-weight=
+:bold;line-height:24px;color:#323232;text-decoration:none;" bgcolor=3D"#FFFFF=
+F" align=3D"center">Avez-vous l'application SeLoger?
+            </td>
+           </tr>
+           <tr>
+            <td valign=3D"middle" align=3D"center" style=3D"Margin:0;padding:=
+0px 0px 24px 0px;">
+             <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0">
+              <tr>
+               <td align=3D"right" style=3D"padding:0;Margin:0px;">
+                <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN011" targe=
+t=3D"_blank" style=3D"text-decoration:none;" name=3D"footer_logo_apple" ><img=
+ src=3D"https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/a40bd5c6-=
+cab9-4e6b-b53b-e7a5c0c1d7dc.png" name=3D"footer_app_apple" alt=3D"app_logo_ap=
+ple" height=3D"40" border=3D"0" style=3D"display: block; text-decoration:none=
+;"></a>
+               </td>
+               <td width=3D"12">&nbsp;</td>
+               <td align=3D"left" style=3D"padding:0;Margin:0px;">
+                <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN012" targe=
+t=3D"_blank" style=3D"text-decoration:none;" name=3D"footer_logo_android" ><i=
+mg src=3D"https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/5d72e23=
+e-df1d-4e6f-aade-b7e601b1aac6.png" name=3D"footer_app_android"  alt=3D"app_lo=
+go_android" height=3D"40" border=3D"0" style=3D"display: block; text-decorati=
+on:none;"></a>
+               </td>
+              </tr>
+             </table>
+            </td>          =20
+           </tr>
+     <!--SPACER LINE-->=20
+           <tr>
+            <td height=3D"1" bgcolor=3D"#E0E0E0" style=3D"height:1px; line-he=
+ight:1px; mso-line-height-alt:1px; mso-line-height:1px; mso-line-height-rule:=
+ exactly; mso-height-alt:1px; mso-height:1px; mso-height-rule: exactly; font-=
+size:1px;">&nbsp;</td>
+           </tr>
+     <!--END SPACER LINE-->
+           <tr>
+            <td style=3D"Margin:0;padding:24px 0px 24px 0px; background-color=
+:#FFFFFF; font-family:'CeraSL', Helvetica, Arial, sans-serif; mso-line-height=
+-rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-weight=
+:normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"#FFF=
+FFF" align=3D"center">
+                <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN013" targe=
+t=3D"_blank" style=3D"color: #323232; text-decoration:underline;" name=3D"foo=
+ter_privacy" >Politique de Confidentialit=C3=A9</a> &middot;=20
+                <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN014" targe=
+t=3D"_blank" style=3D"color: #323232; text-decoration:underline;" name=3D"foo=
+ter_help" >Conditions G=C3=A9n=C3=A9rales d'Utilisation</a>
+            </td>
+           </tr>
+          <tr>
+              <td style=3D"Margin:0;padding:0px 0px 16px 0px; background-colo=
+r:#FFFFFF; font-family:'CeraSL', Helvetica, Arial, sans-serif; mso-line-heigh=
+t-rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-weigh=
+t:normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"#FF=
+FFFF" align=3D"center">
+                  Pour modifier vos pr=C3=A9f=C3=A9rences de suivi dans nos c=
+ommunications, <a href=3D"https://click.by.seloger.com/?qs=3DTOKEN015" target=
+=3D"_blank" style=3D"color: #323232; text-decoration:underline;" name=3D"foot=
+er_unsubscribe" >cliquez ici</a>
+              </td>
+          </tr>
+
+           <tr>
+            <td style=3D"Margin:0;padding:0px 0px 16px 0px; background-color:=
+#FFFFFF; font-family:'CeraSL', Helvetica, Arial, sans-serif; mso-line-height-=
+rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-weight:=
+normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"#FFFF=
+FF" align=3D"center">Cet e-mail vous a =C3=A9t=C3=A9 envoy=C3=A9 sur <span cl=
+ass=3D"appleLinksGrey">owner@example.com</span> parce que vous avez souscrit =
+=C3=A0 une alerte sur SeLoger.
+            </td>
+           </tr>
+           <tr>
+            <td style=3D"Margin:0;padding:0px 0px 16px 0px; background-color:=
+#FFFFFF; font-family:'CeraSL', Helvetica, Arial, sans-serif; mso-line-height-=
+rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-weight:=
+normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"#FFFF=
+FF" align=3D"center">
+            SeLoger / Digital Classifieds France &middot; <span class=3D"appl=
+eLinksGrey">2-8, rue des Italiens &middot; 75009 Paris</span>
+            </td>
+           </tr>
+           <tr>
+            <td style=3D"Margin:0;padding:0px 0px 24px 0px; background-color:=
+#FFFFFF; font-family:'CeraSL', Helvetica, Arial, sans-serif; mso-line-height-=
+rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-weight:=
+normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"#FFFF=
+FF" align=3D"center">
+            Conform=C3=A9ment =C3=A0 la loi Informatique et Libert=C3=A9s, vo=
+us pouvez acc=C3=A9der aux donn=C3=A9es vous concernant, les faire rectifier =
+ou demander leur effacement. Vous disposez =C3=A9galement d'un droit d'opposi=
+tion, d'un droit =C3=A0 la portabilit=C3=A9 et d'un droit =C3=A0 la limitatio=
+n du traitement des donn=C3=A9es qui vous concernent.
+            </td>
+           </tr>
+          </table> =20
+         </td>
+        </tr>
+     </table>
+  <!--END FOOTER-->=20
+  <!--START TEMPLATE NAME-->
+    <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-table=
+-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;=
+background-color:#F9F9F9;width:640px" bgcolor=3D"#F9F9F9" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"640" align=3D"center">
+      <tr>
+       <td>
+        <table class=3D"container-90" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:560px" width=3D"560" bgcolor=3D"#F9F9F9" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+          <tr>
+           <td style=3D"Padding:0px 0px 8px 0px; font-family:'CeraSL', Helvet=
+ica, Arial, sans-serif; text-align: center; font-size: 6px; line-height: 16px=
+; color: #AAAAAA;">SeLoger =E2=80=A2 <a href=3D"https://click.by.seloger.com/=
+?qs=3DTOKEN016"  title=3D"webversion" style=3D"color: #AAAAAA; text-decoratio=
+n: none;">SLG-202501-ALI-RELAXED</a>
+           </td>
+          </tr>
+        </table>=20
+       </td>
+      </tr>
+    </table>
+  <!--END TEMPLATE NAME-->
+    </td>
+   </tr>
+<!--OPEN TRACKING-->=20
+
+<img src=3D"https://click.by.seloger.com/open.aspx?qs=3DTOKEN017&d=3D510011&b=
+mt=3D0" width=3D"1" height=3D"1" alt=3D"">=20
+
+<!--END OPEN TRACKING-->=20
+ </table>
+<!--END MAIN CONTAINER-->
+</div>=20
+</body>
+</html>
+
+--===============7535742580681904778==--

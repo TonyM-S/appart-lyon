@@ -1,0 +1,53 @@
+[project]
+name = "appart-lyon"
+version = "0.1.0"
+description = "Finds furnished rentals with parking around Lyon and sends the best ones to Telegram."
+readme = "README.md"
+authors = [
+    { name = "TonyM-S" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.29.0",
+    "playwright>=1.65.2",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "python-telegram-bot>=22.1",
+    "pyyaml>=6.0.4",
+    "tzdata>=2026.6",
+]
+
+[project.scripts]
+appart-lyon = "appart_lyon.app:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "respx>=0.23.1",
+    "ruff>=0.17.6",
+    "ty>=0.0.114",
+    "types-pyyaml>=6.0.12.20261122",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "N", "RUF"]
+
+[tool.ruff.format]
+docstring-code-format = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff.lint.per-file-ignores]
+# French listing text uses typographic apostrophes and dashes on purpose.
+"src/appart_lyon/enrich/extract.py" = ["RUF001"]

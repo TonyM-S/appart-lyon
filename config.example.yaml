@@ -1,0 +1,88 @@
+# Copy to config.yaml and adjust. Secrets go in .env, never here.
+
+criteria:
+  max_rent_cc: 800        # euros per month, charges included (hard limit)
+  ideal_rent_cc: 650      # full rent points at or below this
+  min_surface_m2: 30      # hard limit
+  furnished_required: true
+  # Sites whose alerts are set to "parking / box" in the saved search: their
+  # listings count as having parking unless the text says "sans parking".
+  # (Their pages can't be read automatically, so the alert filter is the proof.)
+  parking_from_alert_filter: [seloger, leboncoin]
+
+places:
+  work:
+    name: Travail
+    address: Gare Part-Dieu, 69003 Lyon   # example: put your workplace here
+    lat: 45.7605
+    lon: 4.8597
+  centre:
+    name: Bellecour
+    address: Place Bellecour, 69002 Lyon
+    lat: 45.757597
+    lon: 4.831662
+
+# Points out of 100. Linear components give full weight at `best` and zero at
+# `worst` (minutes for commutes, square metres for surface).
+scoring:
+  notify_threshold: 60
+  rent_weight: 30         # between ideal_rent_cc and max_rent_cc
+  car_to_work_peak:
+    weight: 30
+    best: 15
+    worst: 45
+  transit_to_centre:
+    weight: 15
+    best: 20
+    worst: 50
+  surface:
+    weight: 10
+    best: 45
+    worst: 30
+  transit_to_work:
+    weight: 5
+    best: 35
+    worst: 70
+  dpe_weight: 5
+  extras_weight: 5
+
+# Message suggested with each notification. You complete it and send it yourself.
+# {bien} becomes e.g. "studio de 32 m² à Bron"; {dossier} becomes a sentence with
+# your DossierFacile link, or disappears while dossier_url is empty.
+message:
+  dossier_url: ""
+  template: |
+    Bonjour,
+
+    Votre {bien} m'intéresse beaucoup. [à compléter]
+
+    Je m'installe dans la région pour un nouveau poste, et je recherche un logement meublé avec parking.
+
+    {dossier}
+
+    Seriez-vous disponible pour une visite dans les prochains jours ?
+
+    Bien cordialement,
+    [Prénom Nom]
+    [Téléphone]
+
+# Opening each listing page to read parking, DPE, floor... One page at a time,
+# a random 20-60 s apart, at most 20 per hour. A site that blocks (captcha, 403)
+# is paused for 6 hours and its listings go out with "details not verified".
+page_fetch:
+  min_spacing_s: 20
+  max_spacing_s: 60
+  max_per_hour: 20
+  sites:
+    leboncoin: false   # DataDome anti-bot protection
+    seloger: false     # blocked with a captcha on the first try (2026-11-30)
+    bienici: true
+    pap: true
+    logicimmo: true
+
+# Commute times, free and keyless: OSRM (car, no traffic data, so multiplied by
+# these factors) and Transitous (TCL timetables, https://transitous.org/sources/).
+commute:
+  peak_factor: 1.4      # 08:00 and 17:30
+  offpeak_factor: 1.1   # 10:00
+  transit_enabled: true
