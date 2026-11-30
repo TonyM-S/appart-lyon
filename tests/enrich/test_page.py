@@ -9,6 +9,7 @@ from appart_lyon.enrich.page import (
     FetchStatus,
     PageFetcher,
     PageLoad,
+    PageResult,
     RateLimiter,
     classify,
     description_from_html,
@@ -149,9 +150,7 @@ def test_description_comes_from_json_ld_when_present() -> None:
         "</script>"
     )
 
-    assert description_from_html(html, "Menu Accueil Studio") == (
-        "Studio avec place de parking."
-    )
+    assert description_from_html(html, "") == ("Studio avec place de parking.")
 
 
 def test_longest_json_ld_description_wins_including_graphs() -> None:
@@ -165,12 +164,26 @@ def test_longest_json_ld_description_wins_including_graphs() -> None:
     assert description_from_html(html, "") == "une description bien plus longue"
 
 
-def test_page_text_is_the_fallback() -> None:
+def test_listing_sections_are_used_when_there_is_no_json_ld() -> None:
     html = '<script type="application/ld+json">not json</script>'
 
     assert description_from_html(html, "  Studio  meublé\n\n garage ") == (
         "Studio meublé garage"
     )
+
+
+def test_json_ld_and_listing_sections_are_both_kept() -> None:
+    html = (
+        '<script type="application/ld+json">'
+        '{"description": "Studio lumineux."}</script>'
+    )
+
+    assert description_from_html(html, "Parking") == "Studio lumineux. Parking"
+
+
+def test_without_description_nothing_from_the_page_is_used() -> None:
+    # The whole page text (agency address, similar ads...) misled the bot.
+    assert description_from_html("<body>39 rue Centrale</body>", "") == ""
 
 
 # --- Fetcher --------------------------------------------------------------------
@@ -180,9 +193,11 @@ def test_page_text_is_the_fallback() -> None:
 class FakeBrowser:
     pages: list[PageLoad | Exception]
     opened: list[str] = field(default_factory=list)
+    selectors: list[tuple[str, ...]] = field(default_factory=list)
 
-    def open(self, url: str) -> PageLoad:
+    def open(self, url: str, selectors: tuple[str, ...] = ()) -> PageLoad:
         self.opened.append(url)
+        self.selectors.append(selectors)
         page = self.pages.pop(0)
         if isinstance(page, Exception):
             raise page
@@ -253,6 +268,28 @@ def test_a_block_on_one_site_does_not_pause_the_others() -> None:
 
 def test_browser_crash_is_a_failure_not_an_exception() -> None:
     browser = FakeBrowser([RuntimeError("Target closed")])
+
+    result = _fetcher(browser, FakeClock(), pap=True).fetch(
+        "https://pap.fr/a", Site.PAP
+    )
+
+    assert (result.status, result.text) == (FetchStatus.FAILED, None)
+
+
+def test_bienici_pages_are_read_through_their_description_sections() -> None:
+    browser = FakeBrowser([PageLoad(status=200, html="", text="", sections="Garage.")])
+
+    result = _fetcher(browser, FakeClock(), bienici=True).fetch(
+        "https://www.bienici.com/annonce/1", Site.BIENICI
+    )
+
+    assert result == PageResult(FetchStatus.FETCHED, "Garage.")
+    assert ".see-more-description__content" in browser.selectors[0]
+    assert all("agency" not in selector for selector in browser.selectors[0])
+
+
+def test_page_without_any_description_counts_as_not_read() -> None:
+    browser = FakeBrowser([PageLoad(status=200, html="<p>agence</p>", text="agence")])
 
     result = _fetcher(browser, FakeClock(), pap=True).fetch(
         "https://pap.fr/a", Site.PAP

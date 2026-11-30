@@ -56,6 +56,8 @@ class PageLoad:
     status: int | None
     html: str
     text: str
+    sections: str = ""
+    """Text of the listing's own sections (description, features), when known."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -65,7 +67,18 @@ class PageResult:
 
 
 class Browser(Protocol):
-    def open(self, url: str) -> PageLoad: ...
+    def open(self, url: str, selectors: tuple[str, ...] = ()) -> PageLoad: ...
+
+
+# Where each site puts the listing's own text. Never the whole page: agency
+# address, neighbourhood blurbs and similar ads mislead parking and location.
+SITE_SECTIONS: dict[Site, tuple[str, ...]] = {
+    Site.BIENICI: (
+        ".see-more-description__content",
+        ".detailsSection_aboutThisProperty",
+        ".energySection",
+    ),
+}
 
 
 def classify(page: PageLoad) -> FetchStatus:
@@ -81,16 +94,19 @@ def classify(page: PageLoad) -> FetchStatus:
     return FetchStatus.FETCHED
 
 
-def description_from_html(html: str, page_text: str) -> str:
-    """Longest JSON-LD `description` on the page, else the whole visible text."""
+def description_from_html(html: str, sections: str) -> str:
+    """Longest JSON-LD `description` plus the listing's own sections.
+
+    Empty when the page has neither: the rest of the page is never used.
+    """
     descriptions = [
         text
         for block in _JSON_LD.findall(html)
         for text in _json_descriptions(_load_json(block))
     ]
-    if descriptions:
-        return max(descriptions, key=len)
-    return " ".join(page_text.split())
+    parts = [max(descriptions, key=len)] if descriptions else []
+    parts.append(sections)
+    return " ".join(" ".join(parts).split())
 
 
 def _load_json(block: str) -> Any:
@@ -171,7 +187,7 @@ class PageFetcher:
             return PageResult(FetchStatus.SKIPPED)
         self._limiter.wait()
         try:
-            page = self._browser.open(url)
+            page = self._browser.open(url, SITE_SECTIONS.get(site, ()))
         except Exception as exc:
             logger.warning("page %s could not be opened: %s", url, exc)
             return PageResult(FetchStatus.FAILED)
@@ -182,7 +198,11 @@ class PageFetcher:
             return PageResult(status)
         if status is not FetchStatus.FETCHED:
             return PageResult(status)
-        return PageResult(status, description_from_html(page.html, page.text))
+        text = description_from_html(page.html, page.sections)
+        if not text:
+            logger.warning("no listing description found on %s (layout changed?)", url)
+            return PageResult(FetchStatus.FAILED)
+        return PageResult(status, text)
 
 
 class PlaywrightBrowser:
@@ -205,7 +225,7 @@ class PlaywrightBrowser:
     ) -> None:
         self.close()
 
-    def open(self, url: str) -> PageLoad:
+    def open(self, url: str, selectors: tuple[str, ...] = ()) -> PageLoad:
         context = self._ensure_context()
         page = context.new_page()
         try:
@@ -217,6 +237,14 @@ class PlaywrightBrowser:
                 status=response.status if response is not None else None,
                 html=page.content(),
                 text=page.inner_text("body"),
+                sections=page.evaluate(
+                    """(selectors) => selectors
+                        .flatMap((s) => [...document.querySelectorAll(s)])
+                        .map((el) => el.innerText.trim())
+                        .filter(Boolean)
+                        .join(" \\n ")""",
+                    list(selectors),
+                ),
             )
         finally:
             page.close()
