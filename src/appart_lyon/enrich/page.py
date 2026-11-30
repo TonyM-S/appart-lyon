@@ -221,6 +221,40 @@ class PlaywrightBrowser:
         finally:
             page.close()
 
+    def render_html(
+        self,
+        html: str,
+        width: int,
+        height: int,
+        timeout_ms: int = 30_000,
+    ) -> bytes:
+        """Screenshot `html` as JPEG once the page sets `window.mapState = "ready"`.
+
+        Raises:
+            TimeoutError: the page did not get ready in time.
+            RuntimeError: the page reported a failure in `window.mapState`.
+        """
+        from playwright.sync_api import TimeoutError as PlaywrightTimeout
+
+        context = self._ensure_context()
+        page = context.new_page()
+        try:
+            page.set_viewport_size({"width": width, "height": height})
+            page.set_content(html)
+            try:
+                page.wait_for_function(
+                    "window.mapState && window.mapState !== 'loading'",
+                    timeout=timeout_ms,
+                )
+            except PlaywrightTimeout as exc:
+                raise TimeoutError("page not ready in time") from exc
+            state = page.evaluate("window.mapState")
+            if state != "ready":
+                raise RuntimeError(f"page failed: {state}")
+            return page.screenshot(type="jpeg", quality=85)
+        finally:
+            page.close()
+
     def close(self) -> None:
         if self._browser is not None:
             self._browser.close()

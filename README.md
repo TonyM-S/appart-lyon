@@ -35,6 +35,9 @@ Commute times and positions come from free public services. Thanks to them:
   [OpenStreetMap](https://www.openstreetmap.org/copyright) data
   (© OpenStreetMap contributors, ODbL).
 - Geocoding: [Base Adresse Nationale](https://adresse.data.gouv.fr).
+- Maps: [MapLibre GL](https://maplibre.org) with [OpenFreeMap](https://openfreemap.org)
+  tiles (© OpenMapTiles, © OpenStreetMap contributors); TCL lines and stops from
+  [Grand Lyon open data](https://data.grandlyon.com) (Licence Ouverte).
 
 Requests are few (results are cached per ~200 m cell) and carry a User-Agent
 naming this project.

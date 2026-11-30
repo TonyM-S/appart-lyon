@@ -11,6 +11,7 @@ import logging
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime
+from pathlib import Path
 from typing import Protocol
 
 from telegram import InlineKeyboardMarkup
@@ -124,6 +125,7 @@ class Scanner:
         fetcher: Fetcher,
         geocoder: Locator,
         commute: CommuteSource,
+        mapper: Callable[[int, Analysis], Path | None] | None = None,
     ) -> None:
         self._store = store
         self._config = config
@@ -131,6 +133,7 @@ class Scanner:
         self._fetcher = fetcher
         self._geocoder = geocoder
         self._commute = commute
+        self._mapper = mapper
 
     def scan(self, now: datetime) -> ScanReport:
         report = ScanReport()
@@ -157,6 +160,8 @@ class Scanner:
                 if self._store.record_failure(stored.id) >= MAX_ATTEMPTS:
                     self._give_up(stored.id)
                 continue
+            if analysis.notify:
+                analysis = self._with_map(stored.id, analysis)
             self._store.save_analysis(stored.id, analysis)
             if not analysis.notify:
                 self._store.set_status(stored.id, ListingStatus.FILTERED)
@@ -166,6 +171,20 @@ class Scanner:
             if RejectReason.PARKING_UNKNOWN.value in analysis.reasons:
                 self._store.bump(day, "parking_unknown")
         return report
+
+    def _with_map(self, listing_id: int, analysis: Analysis) -> Analysis:
+        if self._mapper is None:
+            return analysis
+        try:
+            path = self._mapper(listing_id, analysis)
+        except Exception:
+            logger.exception(
+                "map of listing %s failed; card goes without it", listing_id
+            )
+            return analysis
+        if path is None:
+            return analysis
+        return analysis.model_copy(update={"map_path": str(path)})
 
     def _give_up(self, listing_id: int) -> None:
         logger.error("listing %s failed %s times, given up", listing_id, MAX_ATTEMPTS)
@@ -202,7 +221,7 @@ async def send_pending(
             await notifier.send_card(
                 format_card(card, now),
                 build_keyboard(stored.id, str(stored.listing.url), card.message),
-                photo=None,
+                photo=_read_map(analysis.map_path),
             )
         except Exception:
             logger.exception("sending listing %s failed; retry next time", stored.id)
@@ -211,3 +230,13 @@ async def send_pending(
         store.bump(now.date(), "sent")
         sent += 1
     return sent
+
+
+def _read_map(path: str | None) -> bytes | None:
+    if path is None:
+        return None
+    try:
+        return Path(path).read_bytes()
+    except OSError:
+        logger.warning("map %s missing; card goes without it", path)
+        return None

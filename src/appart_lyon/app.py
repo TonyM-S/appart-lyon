@@ -34,13 +34,15 @@ from appart_lyon.enrich.page import PageFetcher, PlaywrightBrowser, RateLimiter
 from appart_lyon.ingest import IngestReport, ingest_new_emails
 from appart_lyon.ingest.imap import Mailbox
 from appart_lyon.ingest.redirects import RedirectResolver
+from appart_lyon.maps import MapMaker, TclNetworkSource
 from appart_lyon.notify.telegram import TelegramNotifier, build_application
 from appart_lyon.pipeline import Scanner, send_pending
 from appart_lyon.schedule import PARIS, heartbeat_due, heartbeat_text, is_active
 from appart_lyon.store import Store
 
 SCAN_EVERY_S = 300
-DB_PATH = Path("data") / "appart.db"
+DATA_DIR = Path("data")
+DB_PATH = DATA_DIR / "appart.db"
 LOG_PATH = Path("logs") / "app.log"
 PROJECT_URL = "https://github.com/TonyM-S/appart-lyon"
 # Name, version and a contact: required by the Transitous and OSM usage policies.
@@ -80,6 +82,12 @@ class Worker:
             store = Store(DB_PATH)
             client = httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=20)
             browser = PlaywrightBrowser()
+            maps = MapMaker(
+                browser,
+                TclNetworkSource(client, DATA_DIR / "tcl"),
+                self._config.places,
+                DATA_DIR / "maps",
+            )
             self._scanner = Scanner(
                 store=store,
                 config=self._config,
@@ -96,6 +104,7 @@ class Worker:
                     store,
                     self._config.commute,
                 ),
+                mapper=maps,
             )
         return self._scanner
 

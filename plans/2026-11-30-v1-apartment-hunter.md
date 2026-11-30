@@ -226,10 +226,15 @@ green, one commit.
   *Tests:* placeholders filled from the listing; missing surface or city → the sentence
   still reads correctly; empty dossier link → sentence omitted, not a broken link; unknown
   placeholder in the template → config error at startup.
-- [ ] 11. **Map render.** TCL GeoJSON downloaded once into `data/tcl/`, HTML template,
+- [x] 11. **Map render.** TCL GeoJSON downloaded once into `data/tcl/`, HTML template,
   Playwright screenshot 1280×960, lines near the listing highlighted, stops labelled.
   *Tests:* GeoJSON filtering by distance (pure); render smoke test produces a non-empty
   PNG. Visual check: screenshots of 3 real listings reviewed before moving on.
+  *(Built in `maps.py`: TCL network from the Grand Lyon WFS, cached a month in
+  `data/tcl/`; nearby lines (1.5 km) drawn thick, up to 8 stations labelled; at least
+  1.2 km of neighbourhood kept in view; JPEG 1280x960 sent just before the card. A
+  failing map never blocks the card. Visual check: Bron 50 m, Villeurbanne 800 m,
+  Vénissieux 2 km rendered and reviewed.)*
 - [x] 12. **Telegram.** Card formatting (MarkdownV2 escaping), photo + caption + inline
   keyboard (URL button, copy-text button, status buttons), callbacks update the store.
   Only the owner's chat id is accepted.

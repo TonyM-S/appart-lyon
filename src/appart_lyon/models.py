@@ -140,3 +140,5 @@ class Analysis(BaseModel):
     commute: Commute | None = None
     position: GeoPoint | None = None
     message: str | None = None
+    map_path: str | None = None
+    """Map image sent with the card, when one could be rendered."""

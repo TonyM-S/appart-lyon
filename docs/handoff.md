@@ -176,8 +176,6 @@ points, listed in `Score.missing`.
   real alert arrives (only SeLoger had sent one on 2026-11-30).
 - [ ] 5. Listing page fetch with Playwright (needs a Chromium download, about 150 to
   200 MB), polite rate limit, block detection, degraded mode.
-- [ ] 11. Map PNG: MapLibre + OpenFreeMap tiles + TCL lines (data.grandlyon.com, GTFS
-  shapes from transport.data.gouv.fr as fallback), screenshot with Playwright.
 - [ ] 13. App loop: drive enrichment/notification from `status='new'` rows (not from
   the ingest report), so a crash between storing and notifying loses nothing.
   Call `with_alert_parking()` after extraction (SeLoger/Leboncoin pages can't be

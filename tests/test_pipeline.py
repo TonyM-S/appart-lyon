@@ -1,5 +1,5 @@
 import asyncio
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -309,3 +309,83 @@ def test_analysis_is_a_plain_model() -> None:
         "reasons",
         "score_total",
     }
+
+
+# --- Map image --------------------------------------------------------------
+
+
+def _scanner_with_map(
+    store: Store, mapper: Callable[[int, Analysis], Path | None]
+) -> Scanner:
+    return Scanner(
+        store=store,
+        config=CONFIG,
+        ingest=lambda _: IngestReport(),
+        fetcher=FakeFetcher(
+            {"https://www.pap.fr/annonce/1": PageResult(FetchStatus.FETCHED, GOOD_TEXT)}
+        ),
+        geocoder=FakeGeocoder(),
+        commute=FakeCommute(),
+        mapper=mapper,
+    )
+
+
+def test_a_listing_to_send_gets_its_map(store: Store, tmp_path: Path) -> None:
+    store.add(_raw(1))
+    image = tmp_path / "1.jpg"
+
+    def mapper(stored: object, analysis: Analysis) -> Path:
+        image.write_bytes(b"JPEG")
+        return image
+
+    _scanner_with_map(store, mapper).scan(NIGHT)
+
+    ((_, analysis),) = store.pending_notifications()
+    assert analysis.map_path == str(image)
+
+
+def test_a_failing_map_does_not_lose_the_listing(store: Store) -> None:
+    store.add(_raw(1))
+
+    def mapper(stored: object, analysis: Analysis) -> Path:
+        raise RuntimeError("no WebGL")
+
+    report = _scanner_with_map(store, mapper).scan(NIGHT)
+
+    ((_, analysis),) = store.pending_notifications()
+    assert analysis.map_path is None
+    assert report.errors == 0
+
+
+class PhotoNotifier(FakeNotifier):
+    def __init__(self) -> None:
+        super().__init__()
+        self.photos: list[bytes | None] = []
+
+    async def send_card(
+        self, text: str, keyboard: InlineKeyboardMarkup, photo: bytes | None
+    ) -> None:
+        self.photos.append(photo)
+        await super().send_card(text, keyboard, photo)
+
+
+def test_the_map_is_sent_with_the_card(store: Store, tmp_path: Path) -> None:
+    store.add(_raw(1))
+    image = tmp_path / "1.jpg"
+    image.write_bytes(b"JPEG")
+    _scanner_with_map(store, lambda stored, analysis: image).scan(NIGHT)
+    notifier = PhotoNotifier()
+
+    asyncio.run(send_pending(store, notifier, CONFIG, MORNING))
+
+    assert notifier.photos == [b"JPEG"]
+
+
+def test_a_missing_map_file_sends_the_card_alone(store: Store, tmp_path: Path) -> None:
+    store.add(_raw(1))
+    _scanner_with_map(store, lambda stored, analysis: tmp_path / "gone.jpg").scan(NIGHT)
+    notifier = PhotoNotifier()
+
+    asyncio.run(send_pending(store, notifier, CONFIG, MORNING))
+
+    assert notifier.photos == [None]
