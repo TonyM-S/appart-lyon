@@ -50,6 +50,7 @@ def test_example_config_has_seloger_and_leboncoin_fetch_off() -> None:
     config = load_config(REPO_ROOT / "config.example.yaml")
 
     assert config.page_fetch.sites[Site.SELOGER] is False
+    assert config.page_fetch.sites[Site.LOGICIMMO] is False
     assert config.page_fetch.sites[Site.LEBONCOIN] is False
     assert config.page_fetch.sites[Site.PAP] is True
 
@@ -61,6 +62,7 @@ def test_config_without_a_page_fetch_section_uses_defaults(tmp_path: Path) -> No
     path.write_text(trimmed, "utf-8")
 
     assert load_config(path).page_fetch == PageFetchConfig()
+    assert PageFetchConfig().sites[Site.LOGICIMMO] is False
 
 
 # --- Rate limiter --------------------------------------------------------------

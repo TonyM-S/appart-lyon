@@ -16,7 +16,7 @@ class Site(StrEnum):
 
 # Click-tracking hosts used in alert emails. A listing URL on one of these could
 # not be resolved to the real listing page.
-TRACKER_HOSTS = frozenset({"click.by.seloger.com"})
+TRACKER_HOSTS = frozenset({"click.by.seloger.com", "click.by.logic-immo.com"})
 
 
 class ListingStatus(StrEnum):

@@ -1,4 +1,4 @@
-"""SeLoger alert emails.
+"""SeLoger and Logic-Immo alert emails (both sites send the same template).
 
 Each listing is a group of links named `adprice<n>`, `adtype<n>`, `adcriteria<n>`
 and `adlocation<n>` (for example `adprice1_1`), all pointing to a click-tracking
@@ -9,6 +9,7 @@ listing page later (see `ingest.redirects`).
 import logging
 import re
 from datetime import datetime
+from functools import partial
 from html.parser import HTMLParser
 
 from pydantic import ValidationError
@@ -65,7 +66,7 @@ class _AnchorCollector(HTMLParser):
             self._current = None
 
 
-def parse_seloger(html: str, received_at: datetime) -> list[RawListing]:
+def parse_alert(html: str, received_at: datetime, site: Site) -> list[RawListing]:
     collector = _AnchorCollector()
     collector.feed(html)
     collector.close()
@@ -74,18 +75,18 @@ def parse_seloger(html: str, received_at: datetime) -> list[RawListing]:
     for group, fields in collector.groups.items():
         if group in collector.broadened:
             logger.info(
-                "SeLoger block %s is a broadened-search suggestion, skipped", group
+                "%s block %s is a broadened-search suggestion, skipped", site, group
             )
             continue
         title, url = fields.get("type", ("", ""))
         if not title or not url:
-            logger.info("SeLoger block %s has no title link, skipped", group)
+            logger.info("%s block %s has no title link, skipped", site, group)
             continue
         price_text = fields.get("price", ("", ""))[0]
         try:
             listings.append(
                 RawListing(
-                    site=Site.SELOGER,
+                    site=site,
                     url=url,
                     title=title,
                     rent_cc=_rent_cc(price_text),
@@ -95,8 +96,12 @@ def parse_seloger(html: str, received_at: datetime) -> list[RawListing]:
                 )
             )
         except ValidationError as exc:
-            logger.warning("SeLoger block %s is invalid, skipped: %s", group, exc)
+            logger.warning("%s block %s is invalid, skipped: %s", site, group, exc)
     return listings
+
+
+parse_seloger = partial(parse_alert, site=Site.SELOGER)
+parse_logicimmo = partial(parse_alert, site=Site.LOGICIMMO)
 
 
 def _rent_cc(text: str) -> int | None:

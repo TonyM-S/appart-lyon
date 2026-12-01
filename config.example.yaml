@@ -25,11 +25,12 @@ places:
 # Points out of 100. Linear components give full weight at `best` and zero at
 # `worst` (minutes for commutes, square metres for surface).
 scoring:
-  notify_threshold: 60
-  rent_weight: 30         # between ideal_rent_cc and max_rent_cc
-  car_to_work_peak:
-    weight: 30
-    best: 15
+  notify_threshold: 45    # a listing at the hard limits, ~30 min from work, passes
+  rent_weight: 25         # full at ideal_rent_cc, zero at rent_zero_cc
+  rent_zero_cc: 900       # above the hard limit: 800 still earns 10 points
+  car_to_work_peak:       # the daily drive weighs most
+    weight: 35
+    best: 20
     worst: 45
   transit_to_centre:
     weight: 15
@@ -38,11 +39,11 @@ scoring:
   surface:
     weight: 10
     best: 45
-    worst: 30
-  transit_to_work:
+    worst: 25
+  transit_to_work:        # suburban workplaces rarely take under an hour by TCL
     weight: 5
-    best: 35
-    worst: 70
+    best: 45
+    worst: 90
   dpe_weight: 5
   extras_weight: 5
 
@@ -78,7 +79,7 @@ page_fetch:
     seloger: false     # blocked with a captcha on the first try (2026-11-30)
     bienici: true
     pap: true
-    logicimmo: true
+    logicimmo: false   # blocked (403) on the first try (2026-12-01)
 
 # Commute times, free and keyless: OSRM (car, no traffic data, so multiplied by
 # these factors) and Transitous (TCL timetables, https://transitous.org/sources/).

@@ -8,7 +8,7 @@ from email.message import EmailMessage
 from email.utils import parseaddr, parsedate_to_datetime
 
 from appart_lyon.ingest.parsers import Parser
-from appart_lyon.ingest.parsers.seloger import parse_seloger
+from appart_lyon.ingest.parsers.seloger import parse_logicimmo, parse_seloger
 from appart_lyon.models import RawListing
 
 logger = logging.getLogger(__name__)
@@ -16,6 +16,7 @@ logger = logging.getLogger(__name__)
 # Sender domain (or parent domain) -> parser. Sites are added as their alerts arrive.
 PARSERS: dict[str, Parser] = {
     "seloger.com": parse_seloger,
+    "logic-immo.com": parse_logicimmo,
 }
 
 

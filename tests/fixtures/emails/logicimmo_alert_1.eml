@@ -1,0 +1,697 @@
+From: "LogicImmo" <annonces@alertes.logic-immo.com>
+To: owner@example.com
+Subject: 1 nouvelle annonce : Lyon =?utf-8?q?3=C3=A8me?= arrondissement
+Date: Tue, 01 Dec 2026 05:34:49 -0600
+Message-ID: <fixture-logicimmo-1@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3610979406844046766=="
+
+--===============3610979406844046766==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Version texte non utilisée par le parseur.
+
+--===============3610979406844046766==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir=3D"ltr" xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:o=3D"urn:schem=
+as-microsoft-com:office:office" lang=3D"fr">
+<head>
+    <meta name=3D"HandheldFriendly" content=3D"True">
+    <meta name=3D"format-detection" content=3D"telephone=3Dno date=3Dno, addr=
+ess=3Dno, email=3Dno">
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <title>1 nouvelle annonce : Lyon 3=C3=A8me arrondissement</title>
+    <link rel=3D"preconnect" href=3D"https://fonts.googleapis.com">
+    <link rel=3D"preconnect" href=3D"https://fonts.gstatic.com" crossorigin=
+=3D"">
+    <!--[if (mso 16)]>     <style type=3D"text/css">     a {text-decoration: =
+none;}     </style>     <![endif]--><!--[if gte mso 9]><style>sup { font-size=
+: 100% !important; }</style><![endif]--><!--[if gte mso 9]>     <xml>     <o:=
+OfficeDocumentSettings>     <o:AllowPNG></o:AllowPNG>     <o:PixelsPerInch>96=
+</o:PixelsPerInch>     </o:OfficeDocumentSettings>     </xml>     <![endif]-->
+ <style type=3D"text/css">
+    html{
+        margin: 0;
+    }
+    body{
+        margin: 0;
+        background-color: #F9F9F9;       =20
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+    }
+    #outlook a {
+        padding:0;
+    }
+    span.MsoHyperlink,
+    span.MsoHyperlinkFollowed {
+        color:inherit;
+        mso-style-priority:99;
+    }
+    a.es-button {
+        mso-style-priority:100!important;
+        text-decoration:none!important;
+    }
+    a[x-apple-data-detectors] {
+        color:inherit!important;
+        text-decoration:none!important;
+        font-size:inherit!important;
+        font-family:inherit!important;
+        font-weight:inherit!important;
+        line-height:inherit!important;
+    }
+
+    /* Re-style iPhone automatic links (eg. phone numbers) */
+    .appleLinks a {
+        color: #1C3452;
+        text-decoration: none;
+    }
+    .appleLinksGrey a {
+        color: #323232;
+        text-decoration: none;
+    }
+    .appleLinksWhite a {
+        color: #ffffff !important;
+        text-decoration: none !important;
+    }
+
+/*FONTS*/
+@media screen
+ {
+ .foo
+  {
+   /*ORANGE MAIL*/
+  }
+  @font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2v=
+VnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVI.woff2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,=
+ U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+ @font-face {
+  font-family: 'Open Sans';
+  font-style: bold;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2v=
+VnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVI.woff2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,=
+ U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+ }
+   =20
+    /*RESPONSIVE*/
+ @media only screen and (max-width:320px)
+  {
+   .foo {
+      /*ORANGE MAIL*/
+    }
+    .fixiOS {
+     width: 320px !important;
+    }
+    .mobile-button {
+        align: center !important;
+        text-align: center !important;
+    }
+    .mobile-button span {
+        align: center !important;
+        text-align: center !important;
+        max-width:600px !important;
+        width: 100% !important;
+    }
+    .mobile-button a {
+        align: center !important;
+        text-align: center !important;
+        display:block !important;
+        padding:8px 16px 8px 16px !important;
+    }
+    .col-auto {
+        width: 100% !important;
+        display: block;
+    }
+    .pt-16 {
+        padding-top: 16px!important;
+    }
+    .pt-6 {
+        padding-top: 6px!important;
+    }
+    .pb-8 {
+        padding-bottom: 8px!important;
+    }
+    .pb-16 {
+        padding-bottom: 16px!important;
+    }
+    .pt-24 {
+        padding-top: 16px!important;
+    }
+    .pl-24 {
+        padding-left: 24px!important;
+        padding-right: 24px!important
+    }
+    .mobile-teaser {
+        align: center !important;
+        text-align: center !important;
+    }
+  }
+ @media only screen and (min-width:321px) and (max-width:420px)
+  {
+   .foo {
+        /*ORANGE MAIL*/
+    }
+    .fixiOS {
+        width: 419px !important;
+    }
+    .mobile-button {
+        align: center!important;
+        text-align: center !important;
+    }
+    .mobile-button span {
+        max-width:600px !important;
+        width: 100% !important;
+    }
+    .mobile-button a {
+        align: center !important;
+        text-align: center !important;
+        display:block !important;
+        padding:8px 16px 8px 16px !important;
+    }
+    .col-auto {
+        width: 100% !important;
+        display: block;
+    }
+    .pt-16 {
+        padding-top: 16px!important;
+    }
+    .pt-6 {
+        padding-top: 6px!important;
+    }
+    .pb-8 {
+        padding-bottom: 8px!important;
+    }
+    .pb-16 {
+        padding-bottom: 16px!important;
+    }
+    .pt-24 {
+        padding-top: 24px!important;
+    }
+    .pl-24 {
+        padding-left: 24px!important;
+        padding-right: 24px!important;
+    }
+    .mobile-teaser {
+        align: center !important;
+        text-align: center !important;
+    }
+   }
+  @media screen and (max-width:640px)
+  {
+   .foo {
+        /*ORANGE MAIL*/
+    }
+    .container-fluid {
+        width: 100% !important
+    }
+    .container-90 {
+        width: 91.25% !important;
+        min-width: 310px;
+    }
+    .container-75 {
+        width: 75% !important
+    }
+    .d-none {
+        display: none!important;
+    }
+    .img-fluid {
+        width: 100% !important;
+        height: auto !important;
+    }
+    .col-auto {
+        width: 270px;
+        display: block;
+    }
+    .mobile-button {
+        align: left!important ;
+        text-align: left;
+        width:auto
+    }
+    .mobile-teaser {
+        align: left;
+        text-align: left=20
+    }
+    .h-200 {
+        height: 200px!important;
+    }
+    .es-mobile-hidden, .es-hidden  {
+        display:none!important=20
+    }
+    .es-desk-hidden  {=20
+        width:auto!important; overflow:visible!important; float:none!importan=
+t; max-height:inherit!important; line-height:inherit!important
+    }
+   }   =20
+
+ </style>
+</head>
+<body class=3D"body" style=3D"width:100%;height:100%;padding:0;Margin:0"><sty=
+le type=3D"text/css">
+div.preheader=20
+{ display: none !important; }=20
+</style>
+<div class=3D"preheader" style=3D"font-size: 1px; display: none !important;">=
+1 nouvelle annonce correspondant =C3=A0 vos crit=C3=A8res ont =C3=A9t=C3=A9 p=
+ubli=C3=A9s. Jetez-y un coup d=E2=80=99=C5=93il!</div> =20
+ <div style=3D"background-color:#F9F9F9" lang=3D"fr">
+ <!--[if gte mso 9]>   <v:background xmlns:v=3D"urn:schemas-microsoft-com:vml=
+" fill=3D"t">    <v:fill type=3D"tile" color=3D"#F9F9F9"></v:fill>   </v:back=
+ground>  <![endif]-->
+
+<!--MAIN CONTAINER-->
+  <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-table-l=
+space:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;pa=
+dding:0;Margin:0;width:100%;height:100%;background-repeat:repeat;background-p=
+osition:center top;background-color:#F9F9F9"  cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%">
+   <tr>
+    <td style=3D"padding:0;Margin:0" valign=3D"center"> =20
+     <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;background-color:#FFFFFF;width:640px" bgcolor=3D"#FFFFFF" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"640" align=3D"center">
+      <tr>
+       <td>
+  <!--UNSUB HEADER--> =20
+        <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-t=
+able-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:=
+0px;width:100%;" width=3D"640" bgcolor=3D"#E6F2F8" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" align=3D"center">
+         <tr>
+          <td>
+           <table class=3D"container-90" role=3D"presentation" style=3D"mso-t=
+able-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:=
+0px;width:560px" width=3D"560" bgcolor=3D"#E6F2F8" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" align=3D"center">
+            <tr>
+             <th align=3D"left" class=3D"mobile-teaser col-auto " style=3D"Ma=
+rgin:0px;padding:20px 0px 20px 0px;width:360px">
+              <table class=3D"container-fluid mobile-teaser pb-8" role=3D"pre=
+sentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#E6F2F=
+8" align=3D"left">
+               <tr>
+                <td>
+                 <span style=3D"Margin:0;font-family:'CeraSL', Helvetica, Ari=
+al, sans-serif; mso-line-height-rule:exactly; letter-spacing:0; font-size:12p=
+x;font-style:normal;font-weight:bold;line-height:18px;color:#2B2B2B;">=F0=9F=
+=93=AC Trop de mails ? Vous pouvez d=C3=A9sactiver votre alerte et en cr=C3=
+=A9er une nouvelle avec des crit=C3=A8res plus pr=C3=A9cis</span>
+                </td>
+               </tr>
+              </table>
+             </th>
+             <th width=3D"10" class=3D"d-none">
+             <th class=3D"mobile-teaser col-auto " align=3D"right" style=3D"M=
+argin:0;padding:20px 0px 20px 0px;width:190px" >
+              <table class=3D"container-fluid mobile-teaser pt-6 pb-16" role=
+=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" bgcolor=3D=
+"#E6F2F8" align=3D"right">
+               <tr>
+                <td >
+                 <span style=3D"border-style:solid;border-color:#2B2B2B;backg=
+round:#2B2B2B;border-width:2px;display:inline-block;border-radius:25px;width:=
+auto"><a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN0" name=3D"link_s=
+achange"  style=3D"mso-style-priority:100 !important;text-decoration:none !im=
+portant;mso-line-height-rule:exactly;color:#2B2B2B;font-size:12px;padding:4px=
+ 16px 4px 16px;display:inline-block;background:#E6F2F8;border-radius:25px;fon=
+t-family:'CeraSL', Helvetica, Arial, sans-serif;font-weight:bold;font-style:n=
+ormal;line-height:18px;width:auto;text-align:left;letter-spacing:0;mso-paddin=
+g-alt:4px;mso-border-alt:2px solid #2B2B2B" target=3D"_blank">D=C3=A9sactiver=
+ mon alerte&nbsp;&rarr;</a></span>
+                </td>
+               </tr>
+              </table>
+             </th>
+            </tr>
+           </table>
+          </td>
+         </tr>
+        </table>
+   <!--END UNSUB HEADER--> =20
+   <!--LOGO--> =20
+        <table class=3D"container-90" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:560px" width=3D"560" bgcolor=3D"#FFFFFF" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+         <tr>
+          <td align=3D"center" style=3D"Margin:0px;padding:40px 0px 40px 0px;=
+width:100%;">
+           <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN1" target=3D=
+"_blank" style=3D"text-decoration:none;" name=3D"logo" ><img src=3D"https://e=
+xample.com/img.jpg" alias=3D"logo" name=3D"logo" alt=3D"logicimmo_logo" width=
+=3D"63" border=3D"0" style=3D"display: block;"></a>
+          </td>
+         </tr>
+        </table>
+   <!--END LOGO-->
+       =20
+    <!--HERO TITLE-->
+        <table class=3D"container-90" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:560px" width=3D"560" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" =
+align=3D"center">
+         <tbody>
+          <tr>
+           <td style=3D"Margin:0;padding:0px 0px 16px 0px; background-color:#=
+FFFFFF;" bgcolor=3D"#FFFFFF" align=3D"center">
+            <h1 style=3D"Margin:0;font-family: 'Open Sans', Arial, Helvetica,=
+ sans-serif; mso-line-height-rule:exactly; letter-spacing:0; font-size:24px;f=
+ont-style:normal;font-weight:bold;line-height:32px;color:#000000;">1 nouvelle=
+ annonce pour vous =C3=A0 Lyon 3=C3=A8me arrondissement</h1>
+           </td>
+          </tr>
+         </tbody>
+        </table>
+   <!--END HERO TITLE-->
+        =20
+   =20
+
+
+=20
+
+        =20
+
+
+        =20
+   <!--LISTING-->
+
+    <table class=3D"container-90" role=3D"presentation" style=3D"mso-table-ls=
+pace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;wid=
+th:560px" width=3D"560" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" alig=
+n=3D"center">
+     <tr>
+      <td style=3D"Margin:0;padding:24px 0px 24px 0px; background-color:#FFFF=
+FF;" bgcolor=3D"#FFFFFF" align=3D"center">
+       <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-ta=
+ble-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0=
+px;width:560px" width=3D"560" cellspacing=3D"0" cellpadding=3D"0" border=3D"0=
+" align=3D"center">
+        <tr>=20
+
+<!-- Start Object Picture-->=20
+
+          <th align=3D"left" class=3D"col-auto" valign=3D"top">
+          <table class=3D"container-fluid" role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" align=3D"center" wid=
+th=3D"270">
+           <tr>
+            <td Background=3D"https://example.com/img.jpg" style=3D"backgroun=
+d-image: url('https://example.com/img.jpg'); background-repeat: no-repeat; ba=
+ckground-size: cover; background-position:center; height: 200px; -webkit-bord=
+er-radius: 16px; -moz-border-radius: 16px; border-radius:16px;" class=3D"h-20=
+0" valign=3D"top">
+                <!--[if gte mso 12]>                 <v:image xmlns:v=3D"urn:=
+schemas-microsoft-com:vml" style=3D"width:270px;height:200px;" color=3D"#ffff=
+ff" src=3D"https://example.com/img.jpg" />                 <v:rect xmlns:v=3D=
+"urn:schemas-microsoft-com:vml" fill=3D"false" stroke=3D"false" style=3D"posi=
+tion:relative;width:270px;height:200px;">                 <v:textbox inset=3D=
+"0,0,0,0">                 <![endif]-->
+              <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN2" name=
+=3D"adimage1_1"  style=3D"border: none; text-decoration: none;" target=3D"_bl=
+ank">
+               <table  role=3D"presentation" align=3D"center" border=3D"0" ce=
+llspacing=3D"0" cellpadding=3D"0"class=3D"container-fluid" >
+                <tr>
+                 <td width=3D"270" height=3D"200" class=3D"h-200" align=3D"le=
+ft">
+                  <img src=3D"https://example.com/img.jpg" alt=3D"AU8A6871HDR=
+2" width=3D"270" height=3D"200" style=3D"display: block;" class=3D"img-fluid">
+                 </td>
+                </tr>
+               </table>
+              </a>
+             <!--[if gte mso 12]>     </v:textbox>     </v:rect>     <![endif=
+]-->
+            </td>
+           </tr>
+          </table>
+         </th>
+                     =20
+         =20
+        <!-- End Object Picture-->
+
+         <th width=3D"20" class=3D"d-none">
+         </th>
+         <th align=3D"right" class=3D"col-auto pt-16" width=3D"270">
+          <table class=3D"container-fluid" role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" align=3D"left">
+           <tr>
+            <td align=3D"left" style=3D"font-weight: normal; Padding:0px 0px =
+0px 0px; color: #2B2B2B; line-height:32px; font-family: 'Open Sans', Arial, H=
+elvetica, sans-serif;">
+             <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN3" name=3D=
+"adprice1_1"  style=3D"color: #2B2B2B; font-size:24px; font-style:normal;line=
+-height:32px; font-family: 'Open Sans', Arial, Helvetica, sans-serif; text-de=
+coration: none;" target=3D"_blank"><span style=3D"color: #2B2B2B; font-size:2=
+4px; font-style:normal;line-height:32px; font-family: 'Open Sans', Arial, Hel=
+vetica, sans-serif; text-decoration: none;" ><strong>775=C2=A0=E2=82=AC/mois =
+</strong></span><span style=3D"color: #262626; font-size:14px; font-style:nor=
+mal;line-height:20px; font-family: 'Open Sans', Arial, Helvetica, sans-serif;=
+ text-decoration: none;" >charges comprises</span></a>
+            </td>
+           </tr>
+           <tr>
+            <td align=3D"left" style=3D"font-weight: normal; Padding:4px 0px =
+0px 0px; color: #262626; font-size:16px; font-family: 'Open Sans', Arial, Hel=
+vetica, sans-serif; font-style:normal;line-height:24px;">
+             <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN4" name=3D=
+"adtype1_1"  target=3D"_blank" style=3D"color: #262626; text-decoration: none=
+;"><strong>Appartement</strong></a>
+            </td>
+           </tr>
+           <tr>
+            <td align=3D"left" style=3D"font-weight: normal; Padding:4px 0px =
+0px 0px; color: #262626; font-size:14px; font-family: 'Open Sans', Arial, Hel=
+vetica, sans-serif; font-style:normal;line-height:20px;">
+             <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN5" name=3D=
+"adcriteria1_1"  target=3D"_blank" style=3D"color: #262626; text-decoration: =
+none;">2 pi=C3=A8ces &middot; 39 m=C2=B2</a>
+            </td>
+           </tr>
+           <tr>
+            <td align=3D"left" style=3D"font-weight: normal; Padding:4px 0px =
+0px 0px; color: #262626; font-size:14px; font-family: 'Open Sans', Arial, Hel=
+vetica, sans-serif; font-style:normal;line-height:20px;">
+             <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN6" name=3D=
+"adlocation1_1"  target=3D"_blank" style=3D"color: #646464; text-decoration: =
+none;">
+             Sans Souci,=20
+            =20
+             Lyon 3=C3=A8me arrondissement
+             (69003)
+             </a>
+            </td>
+           </tr>
+           <tr>
+            <td class=3D"mobile-button" style=3D"Margin:0;padding:16px 0px 0p=
+x 0px;" ><span style=3D"border-style:solid;border-color:#2B2B2B;background:#2=
+B2B2B;border-width:2px;display:inline-block;border-radius:25px;width:auto"><a=
+ href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN7" name=3D"adbutton1_1"  =
+style=3D"mso-style-priority:100 !important;text-decoration:none !important;ms=
+o-line-height-rule:exactly;color:#2B2B2B;font-size:16px;padding:4px 16px 4px =
+16px;display:inline-block;background:#FFFFFF;border-radius:25px;font-family: =
+'Open Sans', Arial, Helvetica, sans-serif; font-weight:bold;font-style:normal=
+;line-height:24px;width:auto;text-align:left;letter-spacing:0;mso-padding-alt=
+:4px;mso-border-alt:2px solid #2B2B2B" target=3D"_blank">Voir l'annonce</a></=
+span>
+            </td>
+           </tr>
+          </table>
+         </th>
+        </tr>
+       </table>
+      </td>
+     </tr>
+    </table>
+<!--END LISTING-->
+
+<!--LISTING SPACER-->
+<table class=3D"container-90" role=3D"presentation" style=3D"mso-table-lspace=
+:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:5=
+60px; background-color:#FFFFFF;" width=3D"560" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+  <tr>
+   <td height=3D"1" bgcolor=3D"#E0E0E0" style=3D"height:1px; line-height:1px;=
+ mso-line-height-alt:1px; mso-line-height:1px; mso-line-height-rule: exactly;=
+ mso-height-alt:1px; mso-height:1px; mso-height-rule: exactly; font-size:1px;=
+">&nbsp;</td>
+  </tr>
+ </table>
+<!--END LISTING SPACER-->
+        =20
+           =20
+
+ <!--UNSUB BLOCK-->     =20
+ <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-table-ls=
+pace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;bac=
+kground-color:#FFFFFF;width:640px" bgcolor=3D"#FFFFFF" border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0" width=3D"640" align=3D"center">
+  <tr>
+   <td style=3D"Margin:0;padding:24px 0px 24px 0px">
+    <table class=3D"container-90"  role=3D"presentation" style=3D"mso-table-l=
+space:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px; b=
+order-radius:16px;background-color:#F9F9F9; width:560px" width=3D"560" bgcolo=
+r=3D"#F9F9F9" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"cente=
+r">
+     <tr>
+      <td style=3D"Margin:0;padding:0; background-color:#FFFFFF; font-family:=
+ 'Open Sans', Arial, Helvetica, sans-serif; mso-line-height-rule:exactly; let=
+ter-spacing:0; font-size:16px;font-style:normal;font-weight:normal;line-heigh=
+t:24px;color:#323232;text-decoration:none;" bgcolor=3D"#FFFFFF" align=3D"cent=
+er">
+          <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN8" target=3D"=
+_blank" style=3D"color: #323232; text-decoration:underline;" name=3D"footer_s=
+aunsubscribe" >Arr=C3=AAter cette alerte</a>
+      </td>
+     </tr>
+    </table>
+   </td>
+  </tr>
+ </table>
+<!--END UNSUB BLOCK-->=20
+<!--SPACER-->
+<table class=3D"container-90" role=3D"presentation" style=3D"mso-table-lspace=
+:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:5=
+60px; background-color:#FFFFFF;" bgcolor=3D"#FFFFFF" width=3D"560" cellspacin=
+g=3D"0" cellpadding=3D"0" border=3D"0" align=3D"center">
+  <tr>
+   <td height=3D"1" bgcolor=3D"#E0E0E0" style=3D"height:1px; line-height:1px;=
+ mso-line-height-alt:1px; mso-line-height:1px; mso-line-height-rule: exactly;=
+ mso-height-alt:1px; mso-height:1px; mso-height-rule: exactly; font-size:1px;=
+">&nbsp;</td>
+  </tr>
+ </table>
+<!--END SPACER-->
+
+       </td>
+      </tr>
+     </table>
+                =20
+  <!--FOOTER--> =20
+     <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;background-color:#FFFFFF;width:640px" bgcolor=3D"#FFFFFF" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"640" align=3D"center">
+      <tr>
+       <td>
+        <table class=3D"container-90" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:560px" width=3D"560" bgcolor=3D"#FFFFFF" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+           <tr>
+            <td style=3D"Margin:0;padding:24px 0px 24px 0px; background-color=
+:#FFFFFF; font-family: 'Open Sans', Arial, Helvetica, sans-serif; mso-line-he=
+ight-rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-we=
+ight:normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"=
+#FFFFFF" align=3D"center">
+                <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN9" targ=
+et=3D"_blank" style=3D"color: #323232; text-decoration:underline;" name=3D"fo=
+oter_privacy" >Politique de Confidentialit=C3=A9</a> &middot;=20
+                <a href=3D"https://click.by.logic-immo.com/?qs=3DTOKEN10" tar=
+get=3D"_blank" style=3D"color: #323232; text-decoration:underline;" name=3D"f=
+ooter_help" >Conditions G=C3=A9n=C3=A9rales d'Utilisation</a>
+            </td>
+           </tr>
+           <tr>
+            <td style=3D"Margin:0;padding:0px 0px 16px 0px; background-color:=
+#FFFFFF; font-family: 'Open Sans', Arial, Helvetica, sans-serif; mso-line-hei=
+ght-rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-wei=
+ght:normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"#=
+FFFFFF" align=3D"center">Cet e-mail vous a =C3=A9t=C3=A9 envoy=C3=A9 sur <spa=
+n class=3D"appleLinksGrey">owner@example.com</span> parce que vous avez sousc=
+rit =C3=A0 une alerte sur Logic-Immo.
+            </td>
+           </tr>
+           <tr>
+            <td style=3D"Margin:0;padding:0px 0px 16px 0px; background-color:=
+#FFFFFF; font-family:  'Open Sans', Arial, Helvetica, sans-serif; mso-line-he=
+ight-rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-we=
+ight:normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"=
+#FFFFFF" align=3D"center">
+            Logic-Immo / Digital Classifieds France &middot; <span class=3D"a=
+ppleLinksGrey">2-8, rue des Italiens &middot; 75009 Paris</span>
+            </td>
+           </tr>
+           <tr>
+            <td style=3D"Margin:0;padding:0px 0px 24px 0px; background-color:=
+#FFFFFF; font-family: 'Open Sans', Arial, Helvetica, sans-serif; mso-line-hei=
+ght-rule:exactly; letter-spacing:0; font-size:12px;font-style:normal;font-wei=
+ght:normal;line-height:16px;color:#323232;text-decoration:none;" bgcolor=3D"#=
+FFFFFF" align=3D"center">
+            Conform=C3=A9ment =C3=A0 la loi Informatique et Libert=C3=A9s, vo=
+us pouvez acc=C3=A9der aux donn=C3=A9es vous concernant, les faire rectifier =
+ou demander leur effacement. Vous disposez =C3=A9galement d'un droit d'opposi=
+tion, d'un droit =C3=A0 la portabilit=C3=A9 et d'un droit =C3=A0 la limitatio=
+n du traitement des donn=C3=A9es qui vous concernent.
+            </td>
+           </tr>
+          </table> =20
+         </td>
+        </tr>
+     </table>
+  <!--END FOOTER-->=20
+  <!--START TEMPLATE NAME-->
+    <table class=3D"container-fluid" role=3D"presentation" style=3D"mso-table=
+-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;=
+background-color:#F9F9F9;width:640px" bgcolor=3D"#F9F9F9" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"640" align=3D"center">
+      <tr>
+       <td>
+        <table class=3D"container-90" role=3D"presentation" style=3D"mso-tabl=
+e-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:560px" width=3D"560" bgcolor=3D"#F9F9F9" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" align=3D"center">
+          <tr>
+           <td style=3D"Padding:0px 0px 8px 0px; font-family: 'Open Sans', Ar=
+ial, Helvetica, sans-serif; text-align: center; font-size: 6px; line-height: =
+16px; color: #AAAAAA;">Logic-Immo =E2=80=A2 <a href=3D"https://click.by.logic=
+-immo.com/?qs=3DTOKEN11"  title=3D"webversion" style=3D"color: #AAAAAA; text-=
+decoration: none;">LIM-202503-ALI-STANDARD</a>
+           </td>
+          </tr>
+        </table>=20
+       </td>
+      </tr>
+    </table>
+  <!--END TEMPLATE NAME-->
+    </td>
+   </tr>
+      <!--OPEN TRACKING-->=20
+<img src=3D"https://click.by.logic-immo.com/open.aspx?qs=3DABp7ImQiOjUwNzcsIn=
+QiOjYwMzAsInMiOjUxfQAzAAAAAAFni3_1KBvwSc3yWEAzyJFtMQMOlGAmhBP4eiPoK_tSaF80thZ=
+HnzmSu8sgg1cXHHBC0re2BbD-738qyyAPy1eR245cFbc&d=3D510009&bmt=3D0" width=3D"1" =
+height=3D"1" alt=3D"">=20
+  <!--END OPEN TRACKING-->=20
+ </table>
+<!--END MAIN CONTAINER-->
+</div>=20
+</body>
+</html>
+
+--===============3610979406844046766==--

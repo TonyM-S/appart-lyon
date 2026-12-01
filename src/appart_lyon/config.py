@@ -75,6 +75,8 @@ class LinearComponent(_Strict):
 class Scoring(_Strict):
     notify_threshold: int = Field(ge=0, le=100)
     rent_weight: int = Field(ge=0)
+    rent_zero_cc: int | None = Field(default=None, gt=0)
+    """Rent that earns zero rent points; defaults to the hard limit."""
     car_to_work_peak: LinearComponent
     transit_to_centre: LinearComponent
     surface: LinearComponent
@@ -136,13 +138,14 @@ class MessageConfig(_Strict):
 
 def _default_fetch_sites() -> dict[Site, bool]:
     # SeLoger answered 403 + DataDome captcha on the first try (2026-11-30);
-    # Leboncoin uses the same protection. Both stay off unless switched on.
+    # Leboncoin uses the same protection; Logic-Immo answered 403 (CloudFront) on
+    # 2026-12-01. They stay off unless switched on.
     return {
         Site.LEBONCOIN: False,
         Site.SELOGER: False,
         Site.BIENICI: True,
         Site.PAP: True,
-        Site.LOGICIMMO: True,
+        Site.LOGICIMMO: False,
     }
 
 

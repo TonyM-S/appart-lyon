@@ -1,6 +1,7 @@
 """Hard filters and the score out of 100. Pure functions, no I/O."""
 
 import math
+import re
 from dataclasses import dataclass
 from enum import StrEnum
 
@@ -19,6 +20,9 @@ _DPE_FACTOR = {"A": 1.0, "B": 1.0, "C": 1.0, "D": 0.6, "E": 0.2, "F": 0.0, "G": 
 # Highest floor reachable without a lift that still earns the access extra.
 _MAX_FLOOR_WITHOUT_LIFT = 2
 _EXTRA_ITEMS = 4  # outdoor space, easy access, quiet, bright
+# A room in a shared home, told by the listing title ("Chambre en colocation...",
+# "Colocation - Appartement 6 pièces"). "2 pièces 1 chambre" is a whole flat.
+_SHARED_HOME = re.compile(r"\bcolocation\b|\bcoloc\b|^\s*chambre\b", re.IGNORECASE)
 
 
 class RejectReason(StrEnum):
@@ -28,6 +32,7 @@ class RejectReason(StrEnum):
     NO_PARKING = "no_parking"
     PARKING_UNKNOWN = "parking_unknown"
     DPE_G = "dpe_g"
+    SHARED_HOME = "shared_home"
 
 
 class ScoreComponent(StrEnum):
@@ -102,6 +107,8 @@ def reject_reasons(
         reasons.append(RejectReason.PARKING_UNKNOWN)
     if details.dpe == "G":
         reasons.append(RejectReason.DPE_G)
+    if _SHARED_HOME.search(raw.title):
+        reasons.append(RejectReason.SHARED_HOME)
     return reasons
 
 
@@ -135,7 +142,7 @@ def score_listing(
     rent_component = LinearComponent(
         weight=scoring.rent_weight,
         best=config.criteria.ideal_rent_cc,
-        worst=config.criteria.max_rent_cc,
+        worst=scoring.rent_zero_cc or config.criteria.max_rent_cc,
     )
     linear_inputs: dict[ScoreComponent, tuple[float | None, LinearComponent]] = {
         ScoreComponent.RENT: (effective_rent(raw, details), rent_component),

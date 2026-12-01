@@ -110,6 +110,28 @@ def test_unknown_rent_surface_and_furnished_do_not_reject() -> None:
     assert _reasons(raw, _details(furnished=None)) == []
 
 
+@pytest.mark.parametrize(
+    "title",
+    [
+        "Chambre en colocation appartement meublé",
+        "Colocation - Appartement 6 pièces",
+        "Chambre meublée chez l'habitant",
+        "Appartement en coloc 4 pièces",
+    ],
+)
+def test_room_in_a_shared_home_is_rejected(title: str) -> None:
+    # The surface and rent of a room in a shared flat say nothing about a home
+    # of one's own: these listings scored highest before this filter.
+    assert _reasons(_raw(title=title), _details()) == [RejectReason.SHARED_HOME]
+
+
+@pytest.mark.parametrize(
+    "title", ["Appartement 2 pièces 1 chambre meublé", "Studio meublé"]
+)
+def test_flat_with_a_bedroom_is_not_shared(title: str) -> None:
+    assert _reasons(_raw(title=title), _details()) == []
+
+
 def test_several_reasons_are_all_reported() -> None:
     reasons = _reasons(_raw(rent_cc=900), _details(parking=ParkingStatus.NO))
 
@@ -133,7 +155,9 @@ def test_ideal_listing_scores_100() -> None:
 
 @pytest.mark.parametrize(
     ("rent", "points"),
-    [(600, 30.0), (650, 30.0), (725, 15.0), (800, 0.0)],
+    # Full points at the ideal rent, zero at `rent_zero_cc` (900): the 800 limit
+    # still earns some points, so a listing at the limit is not sunk by rent alone.
+    [(600, 25.0), (650, 25.0), (775, 12.5), (800, 10.0)],
 )
 def test_rent_points(rent: int, points: float) -> None:
     score = _score(_raw(rent_cc=rent), _details(), _commute())
@@ -143,7 +167,7 @@ def test_rent_points(rent: int, points: float) -> None:
 
 @pytest.mark.parametrize(
     ("minutes", "points"),
-    [(10, 30.0), (15, 30.0), (30, 15.0), (45, 0.0), (60, 0.0)],
+    [(10, 35.0), (20, 35.0), (32.5, 17.5), (45, 0.0), (60, 0.0)],
 )
 def test_car_peak_points(minutes: float, points: float) -> None:
     score = _score(_raw(), _details(), _commute(car_to_work_peak_min=minutes))
@@ -153,7 +177,7 @@ def test_car_peak_points(minutes: float, points: float) -> None:
 
 @pytest.mark.parametrize(
     ("surface", "points"),
-    [(30, 0.0), (37.5, 5.0), (45, 10.0), (60, 10.0)],
+    [(25, 0.0), (30, 2.5), (35, 5.0), (45, 10.0), (60, 10.0)],
 )
 def test_surface_points(surface: float, points: float) -> None:
     score = _score(_raw(surface_m2=surface), _details(), _commute())
@@ -198,8 +222,8 @@ def test_extras_points(details: ListingDetails, points: float) -> None:
 def test_missing_data_gives_half_points_and_is_reported() -> None:
     score = _score(_raw(rent_cc=None, surface_m2=None), _details(dpe=None), None)
 
-    assert score.components[ScoreComponent.RENT] == pytest.approx(15.0)
-    assert score.components[ScoreComponent.CAR_TO_WORK_PEAK] == pytest.approx(15.0)
+    assert score.components[ScoreComponent.RENT] == pytest.approx(12.5)
+    assert score.components[ScoreComponent.CAR_TO_WORK_PEAK] == pytest.approx(17.5)
     assert score.components[ScoreComponent.TRANSIT_TO_CENTRE] == pytest.approx(7.5)
     assert score.components[ScoreComponent.TRANSIT_TO_WORK] == pytest.approx(2.5)
     assert score.components[ScoreComponent.SURFACE] == pytest.approx(5.0)
@@ -220,7 +244,46 @@ def test_total_is_rounded_sum_of_components() -> None:
     assert score.total == round(sum(score.components.values()))
 
 
-@pytest.mark.parametrize(("total", "expected"), [(59, False), (60, True), (61, True)])
+def test_studio_at_the_rent_limit_half_an_hour_from_work_is_sent() -> None:
+    # Real listing (Lyon 7e, 2026-11-30): it scored 29 with the first settings.
+    raw = _raw(rent_cc=798, surface_m2=33.5)
+    details = _details(dpe=None, floor=None, extras=frozenset())
+    commute = _commute(
+        car_to_work_peak_min=33.9, transit_to_centre_min=24, transit_to_work_min=70
+    )
+
+    assert should_notify(_score(raw, details, commute).total, CONFIG.scoring)
+
+
+def test_far_from_both_work_and_centre_is_not_sent() -> None:
+    raw = _raw(rent_cc=780, surface_m2=31)
+    details = _details(dpe=None, floor=None, extras=frozenset())
+    commute = _commute(
+        car_to_work_peak_min=40, transit_to_centre_min=40, transit_to_work_min=80
+    )
+
+    assert not should_notify(_score(raw, details, commute).total, CONFIG.scoring)
+
+
+def test_rent_reaches_zero_at_the_hard_limit_when_not_set(tmp_path: Path) -> None:
+    text = (Path(__file__).resolve().parents[1] / "config.example.yaml").read_text(
+        "utf-8"
+    )
+    path = tmp_path / "config.yaml"
+    path.write_text(
+        "\n".join(
+            line for line in text.splitlines() if not line.startswith("  rent_zero_cc:")
+        ),
+        "utf-8",
+    )
+    config = load_config(path)
+
+    score = score_listing(_raw(rent_cc=800), _details(), _commute(), config)
+
+    assert score.components[ScoreComponent.RENT] == pytest.approx(0.0)
+
+
+@pytest.mark.parametrize(("total", "expected"), [(44, False), (45, True), (46, True)])
 def test_notify_threshold(total: int, expected: bool) -> None:
     assert should_notify(total, CONFIG.scoring) is expected
 

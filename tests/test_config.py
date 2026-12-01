@@ -52,7 +52,7 @@ def test_invalid_yaml_is_a_config_error(tmp_path: Path) -> None:
 
 
 def test_weights_not_summing_to_100_are_rejected(tmp_path: Path) -> None:
-    path = _example_with("rent_weight: 30", "rent_weight: 31", tmp_path)
+    path = _example_with("rent_weight: 25", "rent_weight: 26", tmp_path)
 
     with pytest.raises(ConfigError, match="sum to 100"):
         load_config(path)
@@ -66,7 +66,7 @@ def test_ideal_rent_above_max_is_rejected(tmp_path: Path) -> None:
 
 
 def test_linear_component_with_equal_bounds_is_rejected(tmp_path: Path) -> None:
-    path = _example_with("best: 15", "best: 45", tmp_path)
+    path = _example_with("best: 20\n    worst: 45", "best: 45\n    worst: 45", tmp_path)
 
     with pytest.raises(ConfigError, match="best and worst"):
         load_config(path)
